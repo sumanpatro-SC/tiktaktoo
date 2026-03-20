@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <meta name="theme-color" content="#3B82F6">
+    <meta name="description" content="A fun Tic-Tac-Toe game">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center min-h-screen">
+    <div class="text-center bg-white bg-opacity-90 p-8 rounded-lg shadow-lg">
+        <h1 class="text-4xl font-bold mb-8 text-blue-800">Tic-Tac-Toe</h1>
+        <div id="board" class="grid grid-cols-3 gap-2 mb-4">
+            <!-- Board cells will be generated here -->
+        </div>
+        <button id="reset" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded shadow-md transition duration-300">Reset Game</button>
+        <div id="message" class="mt-4 text-xl text-gray-800 font-semibold"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
